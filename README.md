@@ -1,6 +1,6 @@
 import json
 from pathlib import Path
-from datetime import datetime
+from datetime import datetim
 
 DATA_FILE = Path("scrapbook.json")
 
